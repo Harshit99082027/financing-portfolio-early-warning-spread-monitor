@@ -1,0 +1,61 @@
+facility_id,facility_type,region,sector,exposure_usd_m,spread_bps,peer_median_spread_bps,spread_vs_peer_bps,leverage_x,interest_coverage_x,utilisation_pct,score_3m_ago,score_latest,score_change,band,band_3m_ago,flags
+FAC-049,subscription_line,Europe,Private Equity,181.0,311,197,114,4.17,1.81,64.0,37,60,23,RED,AMBER,coverage 1.8x; spread +114bps vs peer median; collateral erosion 11%
+FAC-060,leveraged_loan,US,Healthcare,304.0,569,462,107,6.4,2.6,62.7,42,60,18,RED,AMBER,leverage 6.4x; spread +107bps vs peer median; collateral erosion 16%
+FAC-021,subscription_line,US,Real Estate,593.0,251,197,54,3.97,1.94,81.2,25,57,32,RED,AMBER,coverage 1.9x; utilisation 81%; spread +54bps vs peer median; collateral erosion 16%
+FAC-046,hybrid,Europe,Infrastructure,454.0,321,298,23,5.57,2.33,69.4,52,52,0,RED,RED,leverage 5.6x; coverage 2.3x; collateral erosion 20%
+FAC-045,subscription_line,US,Real Estate,643.0,221,197,24,3.33,1.73,88.0,47,47,0,AMBER,AMBER,coverage 1.7x; utilisation 88%; collateral erosion 12%
+FAC-052,leveraged_loan,Europe,Infrastructure,162.0,495,462,33,4.22,1.48,69.5,50,40,-10,AMBER,RED,coverage 1.5x; collateral erosion 14%
+FAC-020,leveraged_loan,US,Private Credit,97.0,471,462,9,4.14,2.29,91.3,14,34,20,AMBER,GREEN,coverage 2.3x; utilisation 91%; collateral erosion 9%
+FAC-010,hybrid,Europe,Infrastructure,204.0,351,298,53,4.27,3.05,90.5,26,32,6,AMBER,AMBER,utilisation 90%; spread +53bps vs peer median; collateral erosion 7%
+FAC-015,gp_financing,US,Real Estate,228.0,384,350,34,2.47,1.91,73.9,19,32,13,AMBER,GREEN,coverage 1.9x; collateral erosion 8%
+FAC-001,subscription_line,Europe,Private Equity,449.0,249,197,52,4.67,4.22,63.7,10,29,19,AMBER,GREEN,leverage 4.7x; spread +52bps vs peer median; collateral erosion 5%
+FAC-011,gp_financing,US,Software / Technology,58.0,407,350,57,4.55,3.9,48.8,17,29,12,AMBER,GREEN,leverage 4.5x; spread +57bps vs peer median; collateral erosion 6%
+FAC-024,leveraged_loan,US,Healthcare,110.0,507,462,45,5.89,2.88,42.4,19,25,6,AMBER,GREEN,leverage 5.9x
+FAC-032,leveraged_loan,US,Private Credit,292.0,470,462,8,5.63,3.24,62.5,32,25,-7,AMBER,AMBER,leverage 5.6x
+FAC-004,leveraged_loan,Europe,Infrastructure,521.0,430,462,-32,4.55,4.0,61.4,7,19,12,GREEN,GREEN,leverage 4.5x; collateral erosion 6%
+FAC-048,leveraged_loan,US,Healthcare,432.0,503,462,41,4.26,2.47,84.4,14,19,5,GREEN,GREEN,coverage 2.5x; utilisation 84%
+FAC-034,hybrid,Europe,Infrastructure,355.0,353,298,55,4.46,3.73,77.6,24,17,-7,GREEN,GREEN,spread +55bps vs peer median; collateral erosion 7%
+FAC-013,subscription_line,Europe,Private Equity,527.0,246,197,49,4.33,2.7,67.9,15,15,0,GREEN,GREEN,collateral erosion 16%
+FAC-012,leveraged_loan,US,Healthcare,606.0,494,462,32,5.31,4.28,59.9,19,12,-7,GREEN,GREEN,leverage 5.3x
+FAC-016,leveraged_loan,Europe,Infrastructure,502.0,448,462,-14,4.89,4.28,74.2,12,12,0,GREEN,GREEN,leverage 4.9x
+FAC-027,gp_financing,US,Real Estate,88.0,346,350,-4,3.89,2.19,39.4,12,12,0,GREEN,GREEN,coverage 2.2x
+FAC-036,leveraged_loan,US,Healthcare,200.0,445,462,-17,4.59,4.31,42.5,12,12,0,GREEN,GREEN,leverage 4.6x
+FAC-040,leveraged_loan,Europe,Infrastructure,189.0,445,462,-17,4.92,4.15,70.4,12,12,0,GREEN,GREEN,leverage 4.9x
+FAC-050,hybrid,US,Private Credit,101.0,348,298,50,3.61,2.31,55.5,7,12,5,GREEN,GREEN,coverage 2.3x
+FAC-003,gp_financing,US,Real Estate,61.0,349,350,-1,2.21,2.73,85.2,14,7,-7,GREEN,GREEN,utilisation 85%
+FAC-008,leveraged_loan,US,Private Credit,529.0,462,462,0,4.23,2.53,39.4,7,7,0,GREEN,GREEN,collateral erosion 8%
+FAC-019,gp_financing,Europe,Private Equity,417.0,358,350,8,4.38,3.57,81.3,0,7,7,GREEN,GREEN,utilisation 81%
+FAC-025,subscription_line,Europe,Private Equity,646.0,246,197,49,2.81,3.07,70.9,7,7,0,GREEN,GREEN,collateral erosion 7%
+FAC-028,leveraged_loan,Europe,Infrastructure,569.0,441,462,-21,4.31,3.28,72.5,7,7,0,GREEN,GREEN,collateral erosion 5%
+FAC-030,hybrid,US,Healthcare,487.0,344,298,46,4.44,2.85,51.5,17,7,-10,GREEN,GREEN,collateral erosion 6%
+FAC-031,gp_financing,Europe,Private Equity,568.0,370,350,20,3.84,3.71,70.9,7,7,0,GREEN,GREEN,collateral erosion 6%
+FAC-033,subscription_line,US,Real Estate,518.0,197,197,0,3.13,4.04,71.4,7,7,0,GREEN,GREEN,collateral erosion 7%
+FAC-039,gp_financing,US,Real Estate,350.0,331,350,-19,2.76,3.75,77.9,7,7,0,GREEN,GREEN,collateral erosion 7%
+FAC-043,gp_financing,Europe,Private Equity,203.0,370,350,20,2.17,2.58,54.7,7,7,0,GREEN,GREEN,collateral erosion 8%
+FAC-002,hybrid,US,Private Credit,315.0,200,298,-98,2.43,3.46,32.0,0,0,0,GREEN,GREEN,
+FAC-005,subscription_line,US,Software / Technology,49.0,154,197,-43,3.61,2.91,71.5,0,0,0,GREEN,GREEN,
+FAC-006,hybrid,US,Healthcare,545.0,280,298,-18,3.51,4.29,70.4,0,0,0,GREEN,GREEN,
+FAC-007,gp_financing,Europe,Private Equity,356.0,350,350,0,2.45,3.54,73.8,0,0,0,GREEN,GREEN,
+FAC-009,subscription_line,US,Real Estate,397.0,173,197,-24,3.16,3.61,63.1,0,0,0,GREEN,GREEN,
+FAC-014,hybrid,US,Private Credit,249.0,202,298,-96,3.46,4.09,45.3,0,0,0,GREEN,GREEN,
+FAC-017,subscription_line,US,Software / Technology,117.0,192,197,-5,2.93,3.16,61.0,0,0,0,GREEN,GREEN,
+FAC-018,hybrid,US,Healthcare,360.0,324,298,26,3.3,2.83,72.0,0,0,0,GREEN,GREEN,
+FAC-022,hybrid,Europe,Infrastructure,240.0,246,298,-52,2.16,4.17,40.5,0,0,0,GREEN,GREEN,
+FAC-023,gp_financing,US,Software / Technology,463.0,347,350,-3,2.59,2.81,36.6,0,0,0,GREEN,GREEN,
+FAC-026,hybrid,US,Private Credit,367.0,317,298,19,2.99,4.02,40.5,0,0,0,GREEN,GREEN,
+FAC-029,subscription_line,US,Software / Technology,105.0,167,197,-30,3.16,3.58,46.3,0,0,0,GREEN,GREEN,
+FAC-035,gp_financing,US,Software / Technology,46.0,365,350,15,3.06,3.99,45.2,0,0,0,GREEN,GREEN,
+FAC-037,subscription_line,Europe,Private Equity,518.0,179,197,-18,1.99,3.26,68.8,0,0,0,GREEN,GREEN,
+FAC-038,hybrid,US,Private Credit,377.0,253,298,-45,4.06,4.19,32.8,0,0,0,GREEN,GREEN,
+FAC-041,subscription_line,US,Software / Technology,648.0,221,197,24,3.0,2.67,48.5,7,0,-7,GREEN,GREEN,
+FAC-042,hybrid,US,Healthcare,519.0,197,298,-101,2.05,5.17,57.3,0,0,0,GREEN,GREEN,
+FAC-044,leveraged_loan,US,Private Credit,319.0,426,462,-36,3.79,4.8,44.8,0,0,0,GREEN,GREEN,
+FAC-047,gp_financing,US,Software / Technology,251.0,351,350,1,2.0,3.92,44.8,0,0,0,GREEN,GREEN,
+FAC-051,gp_financing,US,Real Estate,56.0,318,350,-32,3.06,3.72,71.7,0,0,0,GREEN,GREEN,
+FAC-053,subscription_line,US,Software / Technology,112.0,96,197,-101,3.34,3.94,53.9,0,0,0,GREEN,GREEN,
+FAC-054,hybrid,US,Healthcare,544.0,298,298,0,3.92,2.56,55.8,0,0,0,GREEN,GREEN,
+FAC-055,gp_financing,Europe,Private Equity,70.0,345,350,-5,1.95,3.39,61.5,0,0,0,GREEN,GREEN,
+FAC-056,leveraged_loan,US,Private Credit,84.0,437,462,-25,4.13,4.1,79.5,7,0,-7,GREEN,GREEN,
+FAC-057,subscription_line,US,Real Estate,456.0,166,197,-31,2.29,4.4,31.5,0,0,0,GREEN,GREEN,
+FAC-058,hybrid,Europe,Infrastructure,313.0,292,298,-6,2.12,3.03,33.6,0,0,0,GREEN,GREEN,
+FAC-059,gp_financing,US,Software / Technology,264.0,315,350,-35,1.55,4.15,29.2,0,0,0,GREEN,GREEN,
